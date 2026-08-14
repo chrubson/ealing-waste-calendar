@@ -1,0 +1,216 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ealing Waste Calendar//90A Mansell Road//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Ealing Waste - 90A Mansell Road
+X-WR-TIMEZONE:Europe/London
+BEGIN:VEVENT
+UID:20260812@ealing-waste-90a-mansell-road
+DTSTAMP:20260812T203053Z
+DTSTART;VALUE=DATE:20260812
+DTEND;VALUE=DATE:20260812
+SUMMARY:♻️ Recycling + Food Waste
+DESCRIPTION:Wystaw pojemnik przed 07:00. Food waste jest odbierany co tydzień. Recycling/rubbish zgodnie z kalendarzem Ealing Council.
+BEGIN:VALARM
+TRIGGER:-PT12H
+ACTION:DISPLAY
+DESCRIPTION:Przypomnienie: wystaw bin przed 07:00
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20260819@ealing-waste-90a-mansell-road
+DTSTAMP:20260812T203053Z
+DTSTART;VALUE=DATE:20260819
+DTEND;VALUE=DATE:20260819
+SUMMARY:🗑️ Rubbish + Food Waste
+DESCRIPTION:Wystaw pojemnik przed 07:00. Food waste jest odbierany co tydzień. Recycling/rubbish zgodnie z kalendarzem Ealing Council.
+BEGIN:VALARM
+TRIGGER:-PT12H
+ACTION:DISPLAY
+DESCRIPTION:Przypomnienie: wystaw bin przed 07:00
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20260826@ealing-waste-90a-mansell-road
+DTSTAMP:20260812T203053Z
+DTSTART;VALUE=DATE:20260826
+DTEND;VALUE=DATE:20260826
+SUMMARY:♻️ Recycling + Food Waste
+DESCRIPTION:Wystaw pojemnik przed 07:00. Food waste jest odbierany co tydzień. Recycling/rubbish zgodnie z kalendarzem Ealing Council.
+BEGIN:VALARM
+TRIGGER:-PT12H
+ACTION:DISPLAY
+DESCRIPTION:Przypomnienie: wystaw bin przed 07:00
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20260902@ealing-waste-90a-mansell-road
+DTSTAMP:20260812T203053Z
+DTSTART;VALUE=DATE:20260902
+DTEND;VALUE=DATE:20260902
+SUMMARY:🗑️ Rubbish + Food Waste
+DESCRIPTION:Wystaw pojemnik przed 07:00. Food waste jest odbierany co tydzień. Recycling/rubbish zgodnie z kalendarzem Ealing Council.
+BEGIN:VALARM
+TRIGGER:-PT12H
+ACTION:DISPLAY
+DESCRIPTION:Przypomnienie: wystaw bin przed 07:00
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20260909@ealing-waste-90a-mansell-road
+DTSTAMP:20260812T203053Z
+DTSTART;VALUE=DATE:20260909
+DTEND;VALUE=DATE:20260909
+SUMMARY:♻️ Recycling + Food Waste
+DESCRIPTION:Wystaw pojemnik przed 07:00. Food waste jest odbierany co tydzień. Recycling/rubbish zgodnie z kalendarzem Ealing Council.
+BEGIN:VALARM
+TRIGGER:-PT12H
+ACTION:DISPLAY
+DESCRIPTION:Przypomnienie: wystaw bin przed 07:00
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20260916@ealing-waste-90a-mansell-road
+DTSTAMP:20260812T203053Z
+DTSTART;VALUE=DATE:20260916
+DTEND;VALUE=DATE:20260916
+SUMMARY:🗑️ Rubbish + Food Waste
+DESCRIPTION:Wystaw pojemnik przed 07:00. Food waste jest odbierany co tydzień. Recycling/rubbish zgodnie z kalendarzem Ealing Council.
+BEGIN:VALARM
+TRIGGER:-PT12H
+ACTION:DISPLAY
+DESCRIPTION:Przypomnienie: wystaw bin przed 07:00
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20260923@ealing-waste-90a-mansell-road
+DTSTAMP:20260812T203053Z
+DTSTART;VALUE=DATE:20260923
+DTEND;VALUE=DATE:20260923
+SUMMARY:♻️ Recycling + Food Waste
+DESCRIPTION:Wystaw pojemnik przed 07:00. Food waste jest odbierany co tydzień. Recycling/rubbish zgodnie z kalendarzem Ealing Council.
+BEGIN:VALARM
+TRIGGER:-PT12H
+ACTION:DISPLAY
+DESCRIPTION:Przypomnienie: wystaw bin przed 07:00
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20260930@ealing-waste-90a-mansell-road
+DTSTAMP:20260812T203053Z
+DTSTART;VALUE=DATE:20260930
+DTEND;VALUE=DATE:20260930
+SUMMARY:🗑️ Rubbish + Food Waste
+DESCRIPTION:Wystaw pojemnik przed 07:00. Food waste jest odbierany co tydzień. Recycling/rubbish zgodnie z kalendarzem Ealing Council.
+BEGIN:VALARM
+TRIGGER:-PT12H
+ACTION:DISPLAY
+DESCRIPTION:Przypomnienie: wystaw bin przed 07:00
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20261007@ealing-waste-90a-mansell-road
+DTSTAMP:20260812T203053Z
+DTSTART;VALUE=DATE:20261007
+DTEND;VALUE=DATE:20261007
+SUMMARY:♻️ Recycling + Food Waste
+DESCRIPTION:Wystaw pojemnik przed 07:00. Food waste jest odbierany co tydzień. Recycling/rubbish zgodnie z kalendarzem Ealing Council.
+BEGIN:VALARM
+TRIGGER:-PT12H
+ACTION:DISPLAY
+DESCRIPTION:Przypomnienie: wystaw bin przed 07:00
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20261014@ealing-waste-90a-mansell-road
+DTSTAMP:20260812T203053Z
+DTSTART;VALUE=DATE:20261014
+DTEND;VALUE=DATE:20261014
+SUMMARY:🗑️ Rubbish + Food Waste
+DESCRIPTION:Wystaw pojemnik przed 07:00. Food waste jest odbierany co tydzień. Recycling/rubbish zgodnie z kalendarzem Ealing Council.
+BEGIN:VALARM
+TRIGGER:-PT12H
+ACTION:DISPLAY
+DESCRIPTION:Przypomnienie: wystaw bin przed 07:00
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20261021@ealing-waste-90a-mansell-road
+DTSTAMP:20260812T203053Z
+DTSTART;VALUE=DATE:20261021
+DTEND;VALUE=DATE:20261021
+SUMMARY:♻️ Recycling + Food Waste
+DESCRIPTION:Wystaw pojemnik przed 07:00. Food waste jest odbierany co tydzień. Recycling/rubbish zgodnie z kalendarzem Ealing Council.
+BEGIN:VALARM
+TRIGGER:-PT12H
+ACTION:DISPLAY
+DESCRIPTION:Przypomnienie: wystaw bin przed 07:00
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20261028@ealing-waste-90a-mansell-road
+DTSTAMP:20260812T203053Z
+DTSTART;VALUE=DATE:20261028
+DTEND;VALUE=DATE:20261028
+SUMMARY:🗑️ Rubbish + Food Waste
+DESCRIPTION:Wystaw pojemnik przed 07:00. Food waste jest odbierany co tydzień. Recycling/rubbish zgodnie z kalendarzem Ealing Council.
+BEGIN:VALARM
+TRIGGER:-PT12H
+ACTION:DISPLAY
+DESCRIPTION:Przypomnienie: wystaw bin przed 07:00
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20261104@ealing-waste-90a-mansell-road
+DTSTAMP:20260812T203053Z
+DTSTART;VALUE=DATE:20261104
+DTEND;VALUE=DATE:20261104
+SUMMARY:♻️ Recycling + Food Waste
+DESCRIPTION:Wystaw pojemnik przed 07:00. Food waste jest odbierany co tydzień. Recycling/rubbish zgodnie z kalendarzem Ealing Council.
+BEGIN:VALARM
+TRIGGER:-PT12H
+ACTION:DISPLAY
+DESCRIPTION:Przypomnienie: wystaw bin przed 07:00
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20261111@ealing-waste-90a-mansell-road
+DTSTAMP:20260812T203053Z
+DTSTART;VALUE=DATE:20261111
+DTEND;VALUE=DATE:20261111
+SUMMARY:🗑️ Rubbish + Food Waste
+DESCRIPTION:Wystaw pojemnik przed 07:00. Food waste jest odbierany co tydzień. Recycling/rubbish zgodnie z kalendarzem Ealing Council.
+BEGIN:VALARM
+TRIGGER:-PT12H
+ACTION:DISPLAY
+DESCRIPTION:Przypomnienie: wystaw bin przed 07:00
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20261118@ealing-waste-90a-mansell-road
+DTSTAMP:20260812T203053Z
+DTSTART;VALUE=DATE:20261118
+DTEND;VALUE=DATE:20261118
+SUMMARY:♻️ Recycling + Food Waste
+DESCRIPTION:Wystaw pojemnik przed 07:00. Food waste jest odbierany co tydzień. Recycling/rubbish zgodnie z kalendarzem Ealing Council.
+BEGIN:VALARM
+TRIGGER:-PT12H
+ACTION:DISPLAY
+DESCRIPTION:Przypomnienie: wystaw bin przed 07:00
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20261125@ealing-waste-90a-mansell-road
+DTSTAMP:20260812T203053Z
+DTSTART;VALUE=DATE:20261125
+DTEND;VALUE=DATE:20261125
+SUMMARY:🗑️ Rubbish + Food Waste
+DESCRIPTION:Wystaw pojemnik przed 07:00. Food waste jest odbierany co tydzień. Recycling/rubbish zgodnie z kalendarzem Ealing Council.
+BEGIN:VALARM
+TRIGGER:-PT12H
+ACTION:DISPLAY
+DESCRIPTION:Przypomnienie: wystaw bin przed 07:00
+END:VALARM
+END:VEVENT
+END:VCALENDAR
